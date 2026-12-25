@@ -1,6 +1,6 @@
 /* PharmQuest service worker: makes the app installable and usable offline.
    When you upload a new index.html, change VERSION so phones fetch the update. */
-const VERSION = "pharmquest-v1";
+const VERSION = "pharmquest-v3";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e=>{
