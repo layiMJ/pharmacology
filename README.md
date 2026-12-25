@@ -8,6 +8,6 @@ Upload everything in this folder to the root of a GitHub repository, then:
    - Android (Chrome): menu > Install app (or Add to Home screen).
    - iPhone (Safari): Share > Add to Home Screen.
 
-Updating: replace `index.html`, and change `VERSION` in `sw.js` (for example `pharmquest-v2`) so installed copies refresh.
+Updating: replace `index.html`, and change `VERSION` in `sw.js` (for example `pharmquest-v3`) so installed copies refresh.
 
 Progress is stored on each device. Use Progress > "Move progress to another device" to copy it across.
