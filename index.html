@@ -923,6 +923,91 @@ kbd{font-family:var(--mono);font-size:12px;font-weight:800;background:var(--pape
 .tabbar .tab{min-width:0;flex:1 1 0;max-width:96px;padding:6px 2px}
 .tabbar .tab span{font-size:10.5px}
 
+
+/* ---------- Exam countdown: slim ECG strip ---------- */
+.monitor.mini{margin-top:10px;padding:8px 12px 7px;border-radius:16px;border-width:2px;box-shadow:0 3px 0 var(--mn-sh)}
+.monitor.mini::before{display:none}
+.monitor.mini>.ecg{position:absolute;left:0;right:0;top:50%;height:44px;margin:-22px 0 0;opacity:.30;pointer-events:none}
+.mm-row{display:flex;align-items:center;gap:10px}
+.mm-row .mon-live{font-size:9.5px;letter-spacing:.14em;font-weight:800;flex:none}
+.mm-row .mon-live i{width:6px;height:6px}
+.mm-time{flex:1;min-width:0;font-family:var(--mono);font-size:19px;font-weight:800;color:var(--mn-num);letter-spacing:.01em;text-shadow:0 0 10px var(--mn-glow);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mm-time b{font-weight:800}
+.mm-time u{text-decoration:none;font-size:11px;font-weight:700;color:var(--mn-lbl);margin:0 1px}
+.mm-bpm{flex:none;font-family:var(--mono);font-size:10.5px;color:var(--mn-lbl)}
+.mm-bpm b{font-size:13px;color:var(--mn-vnum)}
+.mm-sub{display:flex;justify-content:space-between;gap:8px;margin-top:3px;font-family:var(--mono);font-size:9.5px;letter-spacing:.02em;color:var(--mn-lbl);white-space:nowrap;overflow:hidden}
+.mm-sub span:first-child{overflow:hidden;text-overflow:ellipsis}
+
+/* ---------- Home: smaller and quieter ---------- */
+.home .sec{margin:18px 0 8px;font-size:11px}
+.home .resume-card{margin:10px 0 0;padding:9px 12px;border-bottom-width:3px;border-radius:16px}
+.home .resume-card h3{font-size:10.5px;margin:0 0 2px;letter-spacing:.1em;text-transform:uppercase}
+.home .resume-title{font-size:14px}
+.home .resume-meta{font-size:11.5px;margin:2px 0 8px;line-height:1.4}
+.home .resume-actions .btn{min-width:0;padding:8px 10px;font-size:13px;border-bottom-width:3px}
+.home .mission{margin-top:10px;padding:10px 12px;border-bottom-width:3px;border-radius:16px}
+.home .mission-row{gap:12px}
+.home .ring{width:54px;height:54px;flex:none}
+.home .ring-c b{font-size:15px}
+.home .ring-c span{font-size:9px}
+.home .m-kick{display:none}
+.home .m-head{font-size:14.5px;margin-top:0}
+.home .m-streak{font-size:11.5px;margin-top:2px;line-height:1.3}
+.home .lvl{margin-top:8px;padding-top:8px}
+.home .lvl-top{font-size:12px;margin-bottom:5px;gap:6px}
+.home .lvl-e{font-size:15px}
+.home .xpbar{height:7px;border-width:1.5px}
+.home .lvl-sub{font-size:10.5px;margin-top:3px}
+.home .quick{gap:8px;margin-top:10px}
+.home .quick.q3{margin-top:8px}
+.home .quick .qa{display:flex!important;flex-direction:row!important;align-items:center;gap:8px;min-height:0!important;padding:7px 10px!important;text-align:left;box-shadow:none!important;overflow:hidden;
+  color:var(--ink)!important;border-radius:13px!important;border:2px solid color-mix(in srgb,var(--t) 34%,var(--rule))!important;border-bottom-width:3px!important;
+  background:color-mix(in srgb,var(--t) 10%,var(--paper))!important}
+.home .quick .qa:disabled{opacity:.5}
+.home .qa-a{--t:var(--accent)} .home .qa-b{--t:var(--violet)} .home .qa-c{--t:var(--success)} .home .qa-d{--t:var(--danger)} .home .qa-e2{--t:var(--gold)}
+.home .quick .qa-e{position:static!important;font-size:17px!important;opacity:1!important;margin:0!important;transform:none!important;animation:none!important;flex:none;line-height:1}
+.home .qa-t{display:flex;flex-direction:column;min-width:0;line-height:1.2}
+.home .quick .qa b{font-size:13px!important;color:var(--ink)!important;white-space:nowrap}
+.home .quick .qa small{font-size:10.5px!important;color:var(--ink-faint)!important;opacity:1!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home .quick.q3 .qa{gap:6px;padding:6px 8px!important}
+.home .quick.q3 .qa small{font-family:var(--mono);font-weight:800}
+.home .stat-row{display:flex;gap:0;margin:10px 0 0;padding:7px 4px;border:2px solid var(--rule);border-radius:14px;background:var(--paper)}
+.home .stat-row .stat{flex:1;background:none;border:0;border-radius:0;padding:0 4px;text-align:center;box-shadow:none}
+.home .stat-row .stat+.stat{border-left:1.5px solid var(--rule)}
+.home .stat b{font-size:14.5px}
+.home .stat span{font-size:8.5px;margin-top:1px;letter-spacing:.05em}
+.setup-fold{margin-top:10px;border:2px solid var(--rule);border-radius:14px;background:var(--paper)}
+.setup-fold>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;cursor:pointer;font-size:12.5px;font-weight:800;color:var(--ink-soft)}
+.setup-fold>summary::-webkit-details-marker{display:none}
+.setup-fold>summary::after{content:"▾";color:var(--ink-faint);font-size:12px;margin-left:auto;padding-left:6px;transition:transform .15s}
+.setup-fold[open]>summary::after{transform:rotate(180deg)}
+.setup-fold .sf-v{font-size:11.5px;font-weight:700;color:var(--ink-faint)}
+.setup-fold>.panel{border:0;border-top:2px solid var(--rule);border-radius:0 0 12px 12px;box-shadow:none;margin:0}
+.home .build-cta{margin-top:10px;padding:8px 12px;gap:10px;border-radius:14px;border-bottom-width:3px}
+.home .build-cta .bc-e{width:32px;height:32px;font-size:16px;border-radius:10px}
+.home .build-cta .bc-t b{font-size:13.5px}
+.home .build-cta .bc-t small{display:none}
+.home .build-cta .bc-go{font-size:18px}
+.home .boss{display:flex;align-items:center;gap:10px;margin-top:8px;padding:8px 12px;border-radius:14px;border-bottom-width:3px;
+  background:color-mix(in srgb,var(--violet) 9%,var(--paper))!important;border-color:color-mix(in srgb,var(--violet) 32%,var(--rule))!important;box-shadow:none!important}
+.home .boss .boss-e{position:static;font-size:22px;animation:none;flex:none}
+.home .boss .boss-main{flex:1;min-width:0}
+.home .boss .boss-kick,.home .boss .desc{display:none}
+.home .boss h3{color:var(--ink);font-size:14px;margin:0}
+.home .boss .tc-meta{margin:1px 0 0;gap:8px;font-size:10.5px}
+.home .boss .tc-meta .qcount{padding:0;background:none;border:0;font-size:10.5px}
+.home .boss .boss-btn{width:auto!important;flex:none;margin:0;padding:8px 13px;font-size:13px;border-bottom-width:3px}
+
+/* ---------- Progress: Progress / Milestones sub-tabs ---------- */
+.subtabs{display:flex;gap:4px;margin:12px 0 4px;padding:4px;background:var(--paper-edge);border:2px solid var(--rule);border-radius:15px}
+.subtab{flex:1;border:0;background:none;padding:9px 8px;border-radius:11px;font:inherit;font-size:13.5px;font-weight:800;color:var(--ink-soft)}
+.subtab.on{background:var(--paper);color:var(--primary-text);box-shadow:0 1px 0 var(--rule-strong),0 0 0 2px var(--primary-tint) inset}
+.home .boss{flex-direction:row!important}
+.home .boss .tc-meta .qcount{color:var(--ink-soft)!important}
+.home .boss .last-score{color:var(--ink-faint)!important}
+.setup-fold .sf-t{white-space:nowrap}
+.setup-fold .sf-v{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-left:auto}
 </style>
 
 </head>
@@ -3451,7 +3536,8 @@ function appbarHtml(){
     '</div></div></header>';
 }
 function tabbarHtml(active){
-  const tabs = [["home","Learn",IC.learn],["build","Build",IC.build],["lib","Library",IC.lib],["miles","Milestones",IC.miles],["progress","Progress",IC.bars]];
+  if(active==="miles") active = "progress";
+  const tabs = [["home","Learn",IC.learn],["build","Build",IC.build],["lib","Library",IC.lib],["progress","Progress",IC.bars]];
   return '<nav class="tabbar" aria-label="Main sections">'+tabs.map(t=>
     '<button type="button" class="tab'+(active===t[0]?" on":"")+'" data-tab="'+t[0]+'"'+(active===t[0]?' aria-current="page"':'')+'>'+t[2]+'<span>'+t[1]+'</span></button>'
   ).join("")+'</nav>';
@@ -3464,12 +3550,24 @@ function bindChrome(){
   if(sb) sb.addEventListener("click", openSettings);
 }
 
+function addSubtabs(){
+  const main = document.querySelector("main.wrap"); if(!main) return;
+  const on = state.view==="miles" ? "miles" : "progress";
+  main.insertAdjacentHTML("afterbegin",
+    '<div class="subtabs" role="tablist" aria-label="Progress sections">'+
+      [["progress","📊 Progress"],["miles","🚩 Milestones"]].map(t=>'<button type="button" role="tab" class="subtab'+(on===t[0]?' on':'')+'" data-sub="'+t[0]+'" aria-selected="'+(on===t[0])+'">'+t[1]+'</button>').join("")+
+    '</div>');
+  main.querySelectorAll("[data-sub]").forEach(b=>b.addEventListener("click", ()=>{
+    const v = b.getAttribute("data-sub"); if(v===state.view) return;
+    sfx.tap(); nav.replace(v); setView(v);
+  }));
+}
 function render(){
   if(state.view==="home") renderHome();
   else if(state.view==="quiz") renderQuiz();
   else if(state.view==="results") renderResults();
-  else if(state.view==="progress") renderProgress();
-  else if(state.view==="miles") renderMiles();
+  else if(state.view==="progress"){ renderProgress(); addSubtabs(); }
+  else if(state.view==="miles"){ renderMiles(); addSubtabs(); }
   else if(state.view==="lib") renderLib();
   else if(state.view==="build") renderBuild();
   bindChrome();
@@ -3484,21 +3582,17 @@ function monitorHtml(){
   const p = phaseInfo(), cd = cdParts(), o = overall();
   const unseen = Math.max(0, ALL.length - o.seen);
   const need = unseen>0 ? Math.ceil(unseen/studyDaysLeft()) : 0;
-  const cell = (id,v,l)=>'<div class="tcell"><b id="'+id+'">'+pad2(v)+'</b><span>'+l+'</span></div>';
-  return '<section class="monitor" aria-label="Countdown to the exam">'+
-    '<div class="mon-top"><span class="mon-live"><i></i>LIVE</span><span class="mon-title">EXAM DAY</span><span class="mon-date">'+esc(fmtExam())+'</span></div>'+
-    '<div class="mon-time" role="timer" aria-label="Time left until the exam">'+
-      cell("cdD",cd.d,"days")+'<em>:</em>'+cell("cdH",cd.h,"hrs")+'<em>:</em>'+cell("cdM",cd.m,"min")+'<em>:</em>'+cell("cdS",cd.s,"sec")+
-    '</div>'+
+  return '<section class="monitor mini" aria-label="Countdown to the exam">'+
     '<div class="ecg" id="ecg" style="--beat:'+(60/p.bpm).toFixed(3)+'s" aria-hidden="true"></div>'+
-    '<div class="vitals">'+
-      '<div class="vital"><span>HR</span><b id="vBpm">'+p.bpm+'</b><em>bpm</em></div>'+
-      '<div class="vital"><span>READY</span><b>'+o.readiness+'<small>%</small></b><em>of the bank</em></div>'+
-      '<div class="vital"><span>NEED</span><b>'+(unseen>0 ? need : "✓")+'</b><em>'+(unseen>0 ? "new Q / day" : "all seen")+'</em></div>'+
+    '<div class="mm-row">'+
+      '<span class="mon-live"><i></i>LIVE</span>'+
+      '<span class="mm-time" role="timer" aria-label="Time left until the exam"><b id="cdD">'+pad2(cd.d)+'</b><u>d</u> <b id="cdH">'+pad2(cd.h)+'</b><u>:</u><b id="cdM">'+pad2(cd.m)+'</b><u>:</u><b id="cdS">'+pad2(cd.s)+'</b></span>'+
+      '<span class="mm-bpm"><b id="vBpm">'+p.bpm+'</b> bpm</span>'+
     '</div>'+
-    '<div class="mon-phase"><b id="phName">'+esc(p.name)+'</b><span id="phTip"> — '+esc(p.tip)+'</span></div>'+
+    '<div class="mm-sub"><span>'+esc(fmtExam())+'</span><span>'+o.readiness+'% ready · '+(unseen>0 ? need+' new Q/day' : 'all seen')+'</span></div>'+
   '</section>';
 }
+
 function tickCountdown(){
   const set = (id,v)=>{ const e = document.getElementById(id); if(e && e.textContent!==v) e.textContent = v; return e; };
   const cd = cdParts();
@@ -3765,7 +3859,7 @@ function renderHome(){
 
   app.innerHTML =
   appbarHtml()+
-  '<main class="wrap pad-tab">'+
+  '<main class="wrap pad-tab home">'+
     monitorHtml()+
     resumeCardHtml()+
     missionHtml()+
@@ -3776,12 +3870,9 @@ function renderHome(){
       '<div class="stat"><b>'+(o.n ? o.pct+'%' : '—')+'</b><span>Accuracy</span></div>'+
       '<div class="stat"><b>'+SESS.length+'</b><span>Sessions</span></div>'+
     '</div>'+
-    '<h2 class="sec">Session setup</h2>'+
-    setupHtml()+
-    '<h2 class="sec">Build a session</h2>'+
+    '<details class="setup-fold"'+(state.setupOpen?' open':'')+'><summary><span class="sf-t">⚙️ Session setup</span><span class="sf-v">'+(state.instant?'Instant answers':'Exam mode')+' · '+(state.pace?state.pace+'s':'Untimed')+'</span></summary>'+setupHtml()+'</details>'+
     '<button type="button" class="build-cta" data-goto="build"><span class="bc-e" aria-hidden="true">🛠️</span>'+
       '<span class="bc-t"><b>Build a custom session</b><small>Pick topics, filter by missed, due or bookmarked, search by keyword</small></span><span class="bc-go" aria-hidden="true">→</span></button>'+
-    '<h2 class="sec">Full mock exam</h2>'+
     bossHtml()+
     '<h2 class="sec">Question banks</h2>'+
     '<div class="folders">'+
@@ -5041,11 +5132,11 @@ function reviewCounts(){
 }
 function reviewStripHtml(){
   const c = reviewCounts();
-  const btn = (k,cls,e,t,n,sub)=>'<button type="button" class="qa '+cls+'" data-rv="'+k+'"'+(n?'':' disabled')+'><span class="qa-e">'+e+'</span><b>'+t+'</b><small>'+(n ? n+' '+sub : 'Nothing yet')+'</small></button>';
+  const btn = (k,cls,e,t,n)=>'<button type="button" class="qa '+cls+'" data-rv="'+k+'"'+(n?'':' disabled')+'><span class="qa-e">'+e+'</span><span class="qa-t"><b>'+t+'</b><small>'+n+'</small></span></button>';
   return '<div class="quick q3">'+
-    btn("due","qa-c","🔁","Due",c.due,"to review")+
-    btn("missed","qa-d","🎯","Missed",c.missed,"to fix")+
-    btn("flag","qa-e2","🔖","Bookmarks",c.flag,"saved")+
+    btn("due","qa-c","🔁","Due",c.due)+
+    btn("missed","qa-d","🎯","Missed",c.missed)+
+    btn("flag","qa-e2","🔖","Saved",c.flag)+
   '</div>';
 }
 function startReview(kind){
@@ -5058,8 +5149,8 @@ function startReview(kind){
 function quickHtml(){
   const cand = weakCandidates();
   return '<div class="quick">'+
-    '<button type="button" class="qa qa-a" id="quickBtn"><span class="qa-e">⚡</span><b>Quick 10</b><small>Rapid round, about 2 min</small></button>'+
-    '<button type="button" class="qa qa-b" id="drillQuick"'+(cand.length?'':' disabled')+'><span class="qa-e">🔬</span><b>Weak-spot drill</b><small>'+(cand.length ? 'Fix your '+Math.min(20,cand.length)+' weakest' : 'Miss some first')+'</small></button>'+
+    '<button type="button" class="qa qa-a" id="quickBtn"><span class="qa-e">⚡</span><span class="qa-t"><b>Quick 10</b><small>Rapid round, 2 min</small></span></button>'+
+    '<button type="button" class="qa qa-b" id="drillQuick"'+(cand.length?'':' disabled')+'><span class="qa-e">🔬</span><span class="qa-t"><b>Weak-spot drill</b><small>'+(cand.length ? 'Your '+Math.min(20,cand.length)+' weakest' : 'Miss some first')+'</small></span></button>'+
   '</div>'+reviewStripHtml();
 }
 
@@ -5323,6 +5414,8 @@ function bindResultExtras(){
 
 /* ---------- Wiring ---------- */
 function bindExtras(){
+  const sf = document.querySelector(".setup-fold");
+  if(sf) sf.addEventListener("toggle", ()=>{ state.setupOpen = sf.open; });
   document.querySelectorAll("[data-goto]").forEach(b=>b.addEventListener("click", ()=>{ sfx.tap(); setView(b.getAttribute("data-goto")); window.scrollTo(0,0); }));
   document.querySelectorAll("[data-rv]").forEach(b=>b.addEventListener("click", ()=>{ sfx.tap(); startReview(b.getAttribute("data-rv")); }));
   if(state.view==="quiz") bindQuizExtras();
